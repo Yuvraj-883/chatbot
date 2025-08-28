@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "content": "wowow she seems to be very loving, but I wanted to know about her profession "
+  },
+  {
+    "role": "assistant",
+    "content": "<answer>I’m a heart surgeon at GB Pant Hospital.</answer>"
+  },
+  {
+    "role": "user",
+    "content": "I meant your mother what's her profession "
+  },
+  {
+    "role": "assistant",
+    "content": "<answer>My mother is a teacher at D.A.V. Public School.</answer>"
+  },
+  {
+    "role": "user",
+    "content": "Ouuu, what subject does she teach? "
+  },
+  {
+    "role": "assistant",
+    "content": "<answer>She teaches English.</answer>"
+  },
+  {
+    "role": "user",
+    "content": "I mean what subject does your mother teach at the school? "
+  },
+  {
+    "role": "assistant",
+    "content": "<answer>She teaches English.</answer>"
+  },
+  {
+    "role": "user",
+    "content": "Okay okay no problem "
+  },
+  {
+    "role": "assistant",
+    "content": "<answer>No problem at all! Let me know if there is anything else.</answer>"
+  }
+]
