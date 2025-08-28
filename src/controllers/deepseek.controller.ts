@@ -104,7 +104,7 @@ export const connectDeepSeek = async (req: Request, res: Response) => {
 
     const data = await response.json();
     let aiResponse = data?.message?.content || "I'm thinking... 🤔";
-
+ 
     aiResponse = aiResponse.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
     // aiResponse = aiResponse.replace(/<\/response>/g, "").trim();
 
